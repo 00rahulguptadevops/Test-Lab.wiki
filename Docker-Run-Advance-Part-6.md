@@ -1,4 +1,4 @@
-# Docker Run Advanced Part 1
+# Docker Run Advanced Part 6
 
 # Docker Networking
 
@@ -22,5 +22,36 @@ This topic defines some basic Docker networking concepts and prepares you to des
 
 ## Create docker network
 
-                                       docker network create <network-name>
+                                       docker network create --driver bridge <network-name>
 
+
+
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/d13707265d6ec0288db826bce8de4af9892d3fa3/image/createvolume.png)
+
+
+## List docker network
+
+
+
+                                          docker network ls
+
+
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/3a38c49643a409897ae1f61612f0c801861fa2c5/image/dockernetworkls.png)
+
+
+## Inspect docker network
+
+                                     docker network inspect <network-name>
+
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/3a38c49643a409897ae1f61612f0c801861fa2c5/image/instspectnetwork.png)
+
+
+## Run docker with custom network
+
+                              docker run -itd --network <network-name> nginx:latest
+
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/3a38c49643a409897ae1f61612f0c801861fa2c5/image/runwithnetwork.png)
