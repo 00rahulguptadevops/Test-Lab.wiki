@@ -1,7 +1,5 @@
 # Docker Networking
 
-# Docker Networking
-
 This topic defines some basic Docker networking concepts and prepares you to design and deploy your applications to take full advantage of these capabilities.
 
 # Network drivers
