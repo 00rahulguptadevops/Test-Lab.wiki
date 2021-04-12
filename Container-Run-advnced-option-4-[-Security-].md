@@ -21,3 +21,5 @@ Docker is the most popular containerization technology. Upon proper use, it can 
                     `docker run --cap-drop all --cap-add  <command > -u <user>  -it  -d <image name>`
 
 
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/f3e09233a5b9915cfc5cf11afdec672071994d69/image/cap.png)
+
