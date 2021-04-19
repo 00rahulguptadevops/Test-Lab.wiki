@@ -79,4 +79,8 @@ To list all containers statistics with their name, CPU percentage and memory usa
 ![](https://github.com/00rahulguptadevops/Test-Lab/blob/b1db4bdb9312213f2e8761396142a259e2f3288f/image/format2.png)
 
 
+The default format is as follows:
+
+
+
                  `"table {{.ID}}\t{{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}\t{{.MemPerc}}\t{{.NetIO}}\t{{.BlockIO}}\t{{.PIDs}}"`
