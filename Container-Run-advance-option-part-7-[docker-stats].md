@@ -16,6 +16,11 @@ Now, we are going to create the container mysql, which allows to store a data. S
 ![](https://github.com/00rahulguptadevops/Test-Lab/blob/0aa9ec3c2159ac83a208344fd932ed0d24c42a51/image/run_mysql.png)
 
 
+The default format is as follows:
+
+           `"table {{.ID}}\t{{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}\t{{.MemPerc}}\t{{.NetIO}}\t{{.BlockIO}}\t{{.PIDs}}"`
+
+
 Now we are going to do check mysql-server stats. We display the statistics of the container mysql-server to find out a little what it 
 displays.
 
