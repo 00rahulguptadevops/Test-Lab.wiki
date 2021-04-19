@@ -65,4 +65,10 @@ The following example uses a template without headers and outputs the Container 
 
 ![](https://github.com/00rahulguptadevops/Test-Lab/blob/10d58972bca942644d720e54ef2b815cb9c8413c/image/format1.png)
 
+To list all containers statistics with their name, CPU percentage and memory usage in a table format you can use:
 
+                                 `docker stats --format "table {{.Container}}\t{{.CPUPerc}}\t{{.MemUsage}}"`
+
+
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/b1db4bdb9312213f2e8761396142a259e2f3288f/image/format2.png)
