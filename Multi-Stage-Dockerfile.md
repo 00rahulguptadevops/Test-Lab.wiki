@@ -14,11 +14,17 @@ Here i am using this https://github.com/opstree/spring3hibernate.git repository 
 
 Inside spring3hibernate you'll find the following dockerfile
 
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multidockerfile.png)
 
-we told Docker that this image is a stage. We will be able to reference it in other stages. We can copy specific files and folders from this image with the command COPY --from=<Stage Name> 
+You only need the single Dockerfile. You don’t need a separate build script, either. Just run docker build.
 
-Our Multi stage Dockerfile is starting to take shape. We need to add the tomcat stage, and we are done.
 
-The COPY --from=builder tells Docker to precisely copy the files inside the /usr/src/mymaven/target/Spring3HibernateApp.war  inside our tomcat  container.
+                                      `docker build -t <tage name> .`
+
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multibuild.png)
+
+The end result is the same tiny production image as before, with a significant reduction in complexity. You don’t need to create any intermediate images and you don’t need to extract any artifacts to your local system at all.
+
+FROM instruction starts a new build stage with the tomcat:7-jre-alpine image as its base. The COPY --from=builder line copies just the built artifact from the previous stage into this new stage. The war file and any intermediate artifacts are left behind, and not saved in the final image.
 
 
