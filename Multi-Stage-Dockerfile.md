@@ -10,9 +10,15 @@ With multi-stage builds, you use multiple FROM statements in your Dockerfile. Ea
 
 We can have the same tiny image without much complexity as in builder pattern.
 
-Here is my Dockerfile with multi stage
+Here i am using this https://github.com/opstree/spring3hibernate.git repository as a example.
+
+Inside spring3hibernate you'll find the following dockerfile
 
 
+we told Docker that this image is a stage. We will be able to reference it in other stages. We can copy specific files and folders from this image with the command COPY --from=<Stage Name> 
 
+Our Multi stage Dockerfile is starting to take shape. We need to add the tomcat stage, and we are done.
+
+The COPY --from=builder tells Docker to precisely copy the files inside the /usr/src/mymaven/target/Spring3HibernateApp.war  inside our tomcat  container.
 
 
