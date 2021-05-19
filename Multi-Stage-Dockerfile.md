@@ -14,14 +14,14 @@ Here i am using this https://github.com/opstree/spring3hibernate.git repository 
 
 Inside spring3hibernate you'll find the following dockerfile
 
-![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multidockerfile.png)
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multidockerfilev1.png)
 
 You only need the single Dockerfile. You don’t need a separate build script, either. Just run docker build.
 
 
                                       `docker build -t <tage name> .`
 
-![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multibuildv1.png)
+![](https://github.com/00rahulguptadevops/Test-Lab/blob/master/image/multibuild.png)
 
 The end result is the same tiny production image as before, with a significant reduction in complexity. You don’t need to create any intermediate images and you don’t need to extract any artifacts to your local system at all.
 
